@@ -1,0 +1,15 @@
+{
+  "feature_groups": {
+    "aqi_features_new_york": {
+      "description": "AQI features for new_york",
+      "primary_key": [
+        "timestamp"
+      ],
+      "created_at": "2025-12-15T22:04:47.272283",
+      "version": 1,
+      "last_updated": "2025-12-15T22:04:47.351034",
+      "row_count": 2160
+    }
+  },
+  "created_at": "2025-12-15T22:04:47.271519"
+}
